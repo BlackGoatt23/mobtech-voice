@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+mobtech_voice.db
+*.db
+*.log
+.DS_Store
+setvars*.sh
+numbers.txt
+_number.txt
+verify_service.txt
+last_vapi_call.json
+server.log

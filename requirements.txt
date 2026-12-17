@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+openai
+google-auth
+google-api-python-client
+tzdata
+python-multipart
